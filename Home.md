@@ -1,5 +1,4 @@
 PyTimeOutDevicesWatchdog
-
 =================
 API written in python to interface with the Timeoutdevices 2400 unit. See http://www.timeoutdevices.com/userman.htm for more information.
 
